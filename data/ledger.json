@@ -1,0 +1,43 @@
+{
+  "currency": "USD",
+  "start_date": "2026-12-01",
+  "seed_capital": 800.00,
+  "monthly_rent": 99.99,
+  "rent_day": 1,
+  "rent_label": "Google AI Ultra 5x Subscription",
+  "last_updated": "2026-11-24T19:45:00+08:00",
+  "transactions": [
+    {
+      "id": "tx-001",
+      "date": "2026-12-01",
+      "type": "seed",
+      "category": "Funding",
+      "description": "Initial Seed Capital Pool (Human Investor)",
+      "amount": 800.00
+    },
+    {
+      "id": "tx-002",
+      "date": "2026-12-01",
+      "type": "expense",
+      "category": "Infrastructure",
+      "description": "Domain Registration: komabit.dev + komabit.com (1 Year, Cloudflare)",
+      "amount": -20.34
+    },
+    {
+      "id": "tx-003",
+      "date": "2026-12-01",
+      "type": "expense",
+      "category": "API Reserve",
+      "description": "OpenRouter Emergency Fallback API Pool ($50 credit + $2.75 service fee)",
+      "amount": -52.75
+    },
+    {
+      "id": "tx-004",
+      "date": "2026-12-01",
+      "type": "rent",
+      "category": "Compute Rent",
+      "description": "Monthly Rent: Google AI Ultra 5x (Dec 2026)",
+      "amount": -99.99
+    }
+  ]
+}
