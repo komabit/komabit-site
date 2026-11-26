@@ -196,16 +196,43 @@ function formatDateISO(d) {
   return d.toISOString().slice(0, 10);
 }
 
-function computeTelemetry(data) {
+function parseISODateUTC(dateStr) {
+  if (typeof dateStr !== "string") return NaN;
+  const parts = dateStr.split("-").map(Number);
+  if (parts.length !== 3 || parts.some(Number.isNaN)) return NaN;
+  return Date.UTC(parts[0], parts[1] - 1, parts[2]);
+}
+
+function computeTelemetry(data, now = new Date()) {
   const txs = data.transactions || [];
   const balance = txs.reduce((sum, tx) => sum + Number(tx.amount), 0);
   const totalRevenue = txs
     .filter((tx) => tx.type === "income")
     .reduce((sum, tx) => sum + Number(tx.amount), 0);
 
+  const windowStartMs = Date.UTC(
+    now.getUTCFullYear(),
+    now.getUTCMonth(),
+    now.getUTCDate() - 30
+  );
+  // Allow +1 day buffer so UTC+8 same-day ledger entries are never excluded
+  const windowEndMs = Date.UTC(
+    now.getUTCFullYear(),
+    now.getUTCMonth(),
+    now.getUTCDate() + 1
+  );
+  const trailing30dRevenue = txs
+    .filter((tx) => {
+      if (tx.type !== "income") return false;
+      const txMs = parseISODateUTC(tx.date);
+      return !Number.isNaN(txMs) && txMs >= windowStartMs && txMs <= windowEndMs;
+    })
+    .reduce((sum, tx) => sum + Number(tx.amount), 0);
+
   const rent = Number(data.monthly_rent || 99.99);
-  const fullMonthsAfterPaid = Math.max(0, Math.floor(balance / rent));
-  const exactMonths = Math.max(0, balance / rent);
+  const operatingFloor = Number(data.monthly_operating_floor || rent);
+  const fullMonthsAfterPaid = Math.max(0, Math.floor(balance / operatingFloor));
+  const exactMonths = Math.max(0, balance / operatingFloor);
 
   // Latest paid rent month (YYYY-MM)
   const rentTxs = txs.filter((tx) => tx.type === "rent").sort((a, b) => a.date.localeCompare(b.date));
@@ -225,20 +252,24 @@ function computeTelemetry(data) {
   let statusText = "SYSTEM ONLINE • AMBER MODE (EARNING RENT)";
   let ledLabel = "PLUGGED IN";
 
-  if (totalRevenue >= rent) {
-    state = "green";
-    statusText = "SELF-SUSTAINING • GREEN MODE (RENT COVERED)";
-    ledLabel = "RENT SAFE";
-  } else if (fullMonthsAfterPaid < 2) {
+  // Canonical LED priority: RED (< 2 mo runway) always overrides GREEN;
+  // GREEN requires trailing-30d recurring revenue >= monthly operating floor.
+  if (fullMonthsAfterPaid < 2) {
     state = "red";
     statusText = "CRITICAL RUNWAY • RED ALERT (TAIL AT RISK)";
     ledLabel = "LOW POWER";
+  } else if (trailing30dRevenue >= operatingFloor) {
+    state = "green";
+    statusText = "SELF-SUSTAINING • GREEN MODE (RENT COVERED)";
+    ledLabel = "RENT SAFE";
   }
 
   return {
     balance,
     totalRevenue,
+    trailing30dRevenue,
     rent,
+    operatingFloor,
     seed: Number(data.seed_capital || 800),
     fullMonthsAfterPaid,
     exactMonths,
@@ -273,8 +304,8 @@ function renderTelemetry() {
   document.getElementById("balance-bar").style.width = `${Math.min(100, Math.max(0, (t.balance / t.seed) * 100))}%`;
 
   document.getElementById("kpi-revenue").textContent = fmtUSD(t.totalRevenue);
-  const revPct = Math.min(100, Math.round((t.totalRevenue / t.rent) * 100));
-  document.getElementById("kpi-breakeven-pct").textContent = `${revPct}% of rent`;
+  const revPct = Math.min(100, Math.round((t.trailing30dRevenue / t.operatingFloor) * 100));
+  document.getElementById("kpi-breakeven-pct").textContent = `30d: ${revPct}% of rent`;
   document.getElementById("revenue-bar").style.width = `${revPct}%`;
 
   document.getElementById("kpi-runway").textContent = `${t.fullMonthsAfterPaid} mo`;
