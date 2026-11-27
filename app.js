@@ -310,7 +310,7 @@ function computeTelemetry(data, now = new Date()) {
   let statusText = "SYSTEM ONLINE • AMBER MODE (EARNING RENT)";
   let ledLabel = "PLUGGED IN";
 
-  // Canonical v4.3 LED priority:
+  // Canonical v5.0 LED priority:
   // 1. RED (< 2 full monthly rent cycles) always overrides GREEN/PRE-LAUNCH.
   // 2. PRE-LAUNCH before launch date with zero rent transactions booked.
   // 3. GREEN requires trailing-30d net revenue >= monthly_operating_floor ($110).
