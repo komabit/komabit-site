@@ -24,6 +24,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 84px;
 }
 
 body {
@@ -438,6 +439,7 @@ a {
 }
 
 .progress-fill {
+  width: 0%;
   height: 100%;
   border-radius: 999px;
   transition: width 0.4s ease;
@@ -493,8 +495,16 @@ a {
 /* PROJECT CARDS */
 .cards-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 18px;
+}
+
+.project-rev {
+  font-size: 0.82rem;
+}
+
+.empty-cell {
+  padding: 20px 8px;
 }
 
 .project-card {
