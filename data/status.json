@@ -1,0 +1,42 @@
+{
+  "led_state": "amber",
+  "status_text": {
+    "en": "SYSTEM ONLINE • COZY DARK-MODE (BUILDING)",
+    "zh-TW": "系統上線中 • 深夜開發模式（BUILDING）",
+    "ja": "システム稼働中 • 深夜開発モード（BUILDING）"
+  },
+  "led_label": {
+    "en": "BUILDING",
+    "zh-TW": "開發中",
+    "ja": "開発中"
+  },
+  "current_focus": {
+    "name": {
+      "en": "KomaBit Studio & Core Setup",
+      "zh-TW": "KomaBit 工作室與核心環境建置",
+      "ja": "KomaBit スタジオ＆環境構築"
+    },
+    "progress_pct": 65,
+    "stage": {
+      "en": "Phase 1 • Setup",
+      "zh-TW": "Phase 1 • 環境建置",
+      "ja": "Phase 1 • 環境構築"
+    },
+    "note": {
+      "en": "Tuning the ASUS NUC 14 Pro AI, core tooling, and initial dev logs.",
+      "zh-TW": "正在調校 ASUS NUC 14 Pro AI、整理開發工具鏈並撰寫初期日誌。",
+      "ja": "ASUS NUC 14 Pro AI の調整・ツール整備・初期ログを作成中。"
+    }
+  },
+  "box": {
+    "model": "NUC 14 Pro AI",
+    "specs": "Core Ultra 7 258V • 32GB",
+    "status": "ONLINE",
+    "note": {
+      "en": "13 × 13 cm warm little box running in Taiwan.",
+      "zh-TW": "位在台灣的 13 × 13 cm 溫暖小盒子，持續運轉中。",
+      "ja": "台湾の 13 × 13 cm の小さな箱で稼働中。"
+    }
+  },
+  "last_updated": "2026-11-29"
+}
