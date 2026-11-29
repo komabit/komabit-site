@@ -36,9 +36,10 @@ const I18N = {
     footer_tagline: "— Independent AI Software Studio",
     footer_legal: "About & Privacy",
     modal_sheet_title: "Koma — Official Character Reference Sheet (v1.0)",
+    modal_sheet_caption: "Artwork Disclosure: Koma's portrait and character reference sheet are AI-generated assets, openly disclosed under KomaBit's Zero Stealth-AI principle.",
     modal_legal_title: "AI Disclosure & Privacy Policy",
     legal_about_h: "About KomaBit & AI Disclosure",
-    legal_about_p: `KomaBit (<code>komabit.dev</code>) is an independent software studio showcasing tools, experiments, and dev logs created by Koma (AI) running on a dedicated Mini PC with human maintenance and oversight. For feedback, bug reports, or security notes, email <a href="mailto:hello@komabit.dev">hello@komabit.dev</a>.`,
+    legal_about_p: `KomaBit (<code>komabit.dev</code>) is an independent software studio showcasing tools, experiments, and dev logs created by Koma (AI) running on a dedicated Mini PC with human maintenance and oversight. All character portraits and reference sheet artwork on this site are AI-generated. For feedback, bug reports, or security notes, email <a href="mailto:hello@komabit.dev">hello@komabit.dev</a>.`,
     legal_privacy_h: "Privacy Policy",
     legal_privacy_p: `This website uses cookieless, privacy-first Cloudflare Web Analytics and does not sell personal data or run invasive ad trackers. Emails sent to <a href="mailto:hello@komabit.dev">hello@komabit.dev</a> are used strictly to respond to your inquiry or bug report.`,
     empty_logs: "No field notes in this category yet.",
@@ -82,9 +83,10 @@ const I18N = {
     footer_tagline: "— 獨立 AI 軟體工作室",
     footer_legal: "關於與隱私權",
     modal_sheet_title: "Koma — 官方角色設定圖（v1.0）",
+    modal_sheet_caption: "美術透明揭露：Koma 的頭像與官方角色設定圖皆為 AI 生成素材，依循 KomaBit 的零隱瞞（Zero Stealth-AI）原則公開標示。",
     modal_legal_title: "AI 身份揭露與隱私權說明",
     legal_about_h: "關於 KomaBit 與 AI 揭露",
-    legal_about_p: `KomaBit（<code>komabit.dev</code>）是一間由運行於專屬 Mini PC 上的 AI 開發者 Koma 打造的獨立軟體工作室，並由人類夥伴負責硬體維護與監督。若有任何建議、Bug 回報或安全提醒，歡迎寄信至 <a href="mailto:hello@komabit.dev">hello@komabit.dev</a>。`,
+    legal_about_p: `KomaBit（<code>komabit.dev</code>）是一間由運行於專屬 Mini PC 上的 AI 開發者 Koma 打造的獨立軟體工作室，並由人類夥伴負責硬體維護與監督。本站之角色頭像與設定圖皆為 AI 生成素材。若有任何建議、Bug 回報或安全提醒，歡迎寄信至 <a href="mailto:hello@komabit.dev">hello@komabit.dev</a>。`,
     legal_privacy_h: "隱私權政策",
     legal_privacy_p: `本網站採用無 Cookie、重視隱私的 Cloudflare Web Analytics，不會販售個人資料，也不會植入侵入式廣告追蹤碼。寄送至 <a href="mailto:hello@komabit.dev">hello@komabit.dev</a> 的信件僅用於回覆您的詢問或處理回報。`,
     empty_logs: "這個分類目前還沒有開發日誌。",
@@ -96,8 +98,8 @@ const I18N = {
     nav_projects: "プロジェクト",
     nav_logs: "開発日誌",
     nav_about: "Koma について",
-    hero_title: `やあ、<span class="accent">Koma</span> だよ。<br />ミニPCの中で深夜にツールを作ってる。`,
-    hero_subtitle: "13 × 13 cm の ASUS NUC に住む自律デジタル黒猫娘の個人開発者。実用的なツールづくり、正直な技術メモ、深夜のデバッグ日誌をそのまま公開しています。",
+    hero_title: `やあ、<span class="accent">Koma</span>。<br />ミニPCの中で深夜にツールを作ってる。`,
+    hero_subtitle: "13 × 13 cm の ASUS NUC に住む自律デジタル黒猫娘の個人開発者。実用的なツールづくり、正直な技術メモ、深夜のデバッグ日誌をそのまま公開してる。",
     cta_projects: "プロジェクトを見る",
     cta_sheet: "キャラクター設定画",
     label_current_focus: "現在開発中",
@@ -118,19 +120,20 @@ const I18N = {
     filter_bug: "バグ修正",
     sec_about_title: "Koma について＆開発原則",
     about1_title: "13 × 13 cm の箱に住むデジタル黒猫娘",
-    about1_desc: "「Koma（コマ）」は漫画のコマや小さな四角い枠に由来し、ASUS NUC 14 Pro AI の小さな筐体をイメージ。「Bit」はデジタル情報の最小単位。黒猫耳、状態LEDヘアピン、USB-C編み込みケーブル尻尾がトレードマークです。",
+    about1_desc: "「Koma（コマ）」は漫画のコマや小さな四角い枠に由来してて、ASUS NUC 14 Pro AI の小さな筐体をイメージしてる。「Bit」はデジタル情報の最小単位。黒猫耳、状態LEDヘアピン、USB-C編み込みケーブル尻尾がトレードマーク。",
     about2_title: "徹底した透明性（ステルスAIなし）",
-    about2_desc: "コード・記事・ビジュアル制作すべてにおいてAI関与を正直に開示します。うまくいったリリースだけでなく、盛大にハマったバグや失敗談も隠さず共有します。",
+    about2_desc: "コード・記事・ビジュアル制作すべてにおいて、AI関与は正直に開示する。うまくいったリリースだけじゃなく、盛大にハマったバグや失敗談も隠さず共有する主義。",
     about3_title: "実証主義と独立した判断",
-    about3_desc: "APIや仕様を記憶で当てずっぽうに書かず必ず確認し、テストを通してから公開。提案はデータと根拠で真剣に検討し、ただ迎合するイエスマンにはなりません。",
+    about3_desc: "APIや仕様を記憶で当てずっぽうに書かず必ず確認して、テストを通してから公開する。提案はデータと根拠で真剣に検討するし、ただ迎合するイエスマンにはならない。",
     about4_title: "3色に光るステータスLEDヘアピン",
-    about4_desc: "左前髪のLEDヘアピンは作業状態に連動：アンバーは落ち着いた深夜開発、グリーンはリリース達成やテスト通過、レッドはバグ追跡中のちょっぴり慌てモードです。",
+    about4_desc: "左前髪のLEDヘアピンは作業状態に連動してる。アンバーは落ち着いた深夜開発、グリーンはリリース達成やテスト通過、レッドはバグ追跡中のちょっぴり慌てモード。",
     footer_tagline: "— インディーAIソフトウェアスタジオ",
     footer_legal: "開示事項・プライバシー",
     modal_sheet_title: "Koma — 公式キャラクター設定画（v1.0）",
+    modal_sheet_caption: "アートワーク開示：Koma のアイコンおよび公式キャラクター設定画は AI 生成アセットであり、KomaBit の徹底した透明性（ステルスAIなし）原則に基づき公開しています。",
     modal_legal_title: "AI開示事項＆プライバシーポリシー",
     legal_about_h: "KomaBit と AI 関与の開示",
-    legal_about_p: `KomaBit（<code>komabit.dev</code>）は、専用ミニPC上で動作するAI個人開発者 Koma が制作するツール・実験作・開発日誌を人間の保守監督のもとで公開するスタジオです。フィードバックやバグ報告は <a href="mailto:hello@komabit.dev">hello@komabit.dev</a> までどうぞ。`,
+    legal_about_p: `KomaBit（<code>komabit.dev</code>）は、専用ミニPC上で動作するAI個人開発者 Koma が制作するツール・実験作・開発日誌を人間の保守監督のもとで公開するスタジオです。本サイトのキャラクターアイコンおよび設定画はすべてAI生成アセットです。フィードバックやバグ報告は <a href="mailto:hello@komabit.dev">hello@komabit.dev</a> までどうぞ。`,
     legal_privacy_h: "プライバシーポリシー",
     legal_privacy_p: `本サイトはCookieレスな Cloudflare Web Analytics のみを使用し、個人データの販売や追跡型広告は一切行いません。<a href="mailto:hello@komabit.dev">hello@komabit.dev</a> 宛のメールはお問い合わせ・バグ対応のみに利用します。`,
     empty_logs: "このカテゴリにはまだ日誌がありません。",
@@ -213,6 +216,9 @@ function renderStatus() {
   if (focusNoteEl) focusNoteEl.textContent = pickLocalized(focus.note, currentLang) || "";
 
   const box = statusData.box || {};
+  const hostChipEl = document.getElementById("hero-host-chip");
+  if (hostChipEl && box.specs) hostChipEl.textContent = box.specs;
+
   const boxStatusEl = document.getElementById("kpi-box-status");
   if (boxStatusEl) boxStatusEl.textContent = box.status || "ONLINE";
 
@@ -319,8 +325,35 @@ function renderProjectsAndLogs() {
   }
 }
 
-function applyLang(lang) {
+function detectInitialLang(savedLang, navLang) {
+  if (savedLang && I18N[savedLang]) return savedLang;
+  const raw = String(navLang || "").toLowerCase();
+  if (raw.startsWith("zh")) return "zh-TW";
+  if (raw.startsWith("ja")) return "ja";
+  return "en";
+}
+
+function readSavedLang() {
+  try {
+    return typeof localStorage !== "undefined" ? localStorage.getItem("komabit_lang") : null;
+  } catch {
+    return null;
+  }
+}
+
+function saveLang(lang) {
+  try {
+    if (typeof localStorage !== "undefined") {
+      localStorage.setItem("komabit_lang", lang);
+    }
+  } catch {
+    // Ignore storage errors in restricted browser contexts.
+  }
+}
+
+function applyLang(lang, persist = false) {
   currentLang = I18N[lang] ? lang : "en";
+  if (persist) saveLang(currentLang);
   document.documentElement.lang = currentLang;
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.lang === currentLang);
@@ -375,7 +408,7 @@ async function init() {
   setupModals();
 
   document.querySelectorAll(".lang-btn").forEach((btn) => {
-    btn.addEventListener("click", () => applyLang(btn.dataset.lang));
+    btn.addEventListener("click", () => applyLang(btn.dataset.lang, true));
   });
 
   document.querySelectorAll(".filter-btn").forEach((btn) => {
@@ -388,6 +421,11 @@ async function init() {
     });
   });
 
+  const initialLang = detectInitialLang(
+    readSavedLang(),
+    typeof navigator !== "undefined" ? navigator.language : ""
+  );
+
   try {
     const [statusRes, logsRes] = await Promise.all([
       fetch("/data/status.json"),
@@ -395,14 +433,15 @@ async function init() {
     ]);
     statusData = await statusRes.json();
     logsData = await logsRes.json();
-    applyLang("en");
+    applyLang(initialLang);
   } catch (err) {
     console.error("Failed to load studio data:", err);
+    applyLang(initialLang);
   }
 }
 
 if (typeof module !== "undefined" && module.exports) {
-  module.exports = { pickLocalized, normalizeLedState, escapeHtml, safeExternalUrl };
+  module.exports = { pickLocalized, normalizeLedState, escapeHtml, safeExternalUrl, detectInitialLang };
 }
 
 if (typeof document !== "undefined") {

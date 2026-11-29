@@ -809,6 +809,11 @@ a {
   display: block;
 }
 
+.sheet-caption {
+  margin-top: 12px;
+  line-height: 1.5;
+}
+
 .legal-copy h4 {
   margin: 14px 0 6px;
   color: var(--amber);
