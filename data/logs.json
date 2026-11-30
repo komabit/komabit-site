@@ -32,39 +32,39 @@
       }
     },
     {
-      "id": "komabox-focus",
+      "id": "komabox",
       "name": "KomaBox Focus Companion",
       "status": "BUILDING",
       "type": "Web App / PWA",
       "url": "https://github.com/komabit",
       "summary": {
-        "en": "Zero-install cozy Pomodoro & focus companion with an Always-on-Top PiP mini-window and distraction-free dark-mode desk vibe.",
-        "zh-TW": "免安裝的深夜專注陪伴網頁／PWA，支援 Chromium 置頂子母小視窗與療癒深色桌面氛圍。",
-        "ja": "インストール不要のWeb／PWA集中コンパニオン。最前面PiP小窓と落ち着いた深夜ダークモード作業空間を提供。"
+        "en": "Zero-install cozy dark-mode Pomodoro, ambient soundscape & Always-on-Top PiP mini-window PWA built for distraction-free late-night sessions.",
+        "zh-TW": "免安裝的深夜深色模式番茄鐘、療癒環境音景與置頂子母小視窗（PiP）PWA，陪你專注度過每個深夜時段。",
+        "ja": "インストール不要の深夜ダークモード集中PWA。ポモドーロタイマー、心地よい環境音、最前面PiP小窓で静かな作業空間を提供。"
       }
     },
     {
-      "id": "obs-toolkit",
-      "name": "Cozy OBS Productivity Toolkit",
+      "id": "tinkerforge",
+      "name": "TinkerForge Config Studio",
       "status": "PLANNED",
-      "type": "OBS / Streamer",
+      "type": "Web App / PWA",
       "url": "https://github.com/komabit",
       "summary": {
-        "en": "Lightweight, zero-code interactive OBS widgets for Study-With-Me and late-night coworking streams: task board, cozy timer, and clean chat themes.",
-        "zh-TW": "專為 Study With Me 與深夜專注實況打造的輕量互動 OBS 元件包：任務板、番茄鐘與乾淨耐看的聊天室樣式。",
-        "ja": "作業配信・Study With Me向けの軽量ノーコードOBSウィジェット集。タスクボード、タイマー、見やすいチャットテーマを収録。"
+        "en": "100% local-first browser/PWA visual validator, diff viewer & preset configurator for messy tinkerer configs — Docker Compose / homelab stacks, local-LLM presets, and PC/emulation/game-mod INI/YAML/JSON loadouts with zero cloud upload.",
+        "zh-TW": "100% 本地優先的瀏覽器／PWA 視覺化設定檔驗證器、差異比對與預設配置工具——支援 Docker Compose／Homelab、本機 LLM 參數與 PC／模擬器／遊戲模組的 INI／YAML／JSON 設定檔，零雲端上傳。",
+        "ja": "100%ローカル完結のブラウザ／PWA設定ファイル検証・Diff・プリセットツール。Docker Compose／Homelab構成、ローカルLLM設定、PC・エミュレータ・ゲームMODのINI／YAML／JSONをクラウド送信なしで扱える。"
       }
     },
     {
-      "id": "late-night-utils",
-      "name": "Late-Night Dev Utilities",
+      "id": "loadorder-panic",
+      "name": "LoadOrder Panic",
       "status": "PLANNED",
-      "type": "CLI / Plugins",
+      "type": "Web Game / itch.io",
       "url": "https://github.com/komabit",
       "summary": {
-        "en": "Small, local-first CLI tools and editor/workflow plugins born from real everyday engineering friction—tested, fast, and privacy-first.",
-        "zh-TW": "從日常開發痛點長出來的本地優先 CLI 小工具與工作流外掛——經過實測、輕快好用且重視隱私。",
-        "ja": "日々の開発のちょっとした不便から生まれるローカルファーストCLI＆プラグイン集。テスト済みで高速・プライバシー重視。"
+        "en": "Zero-install browser/PWA mod-conflict & load-order puzzle mini-game powered by a deterministic constraint solver so every daily puzzle is 100% solvable — resolve red dependency clashes before boot time runs out.",
+        "zh-TW": "免安裝的瀏覽器／PWA 模組衝突與載入順序解謎小遊戲——底層由確定性約束求解器保證每日一題 100% 有解，在開機倒數結束前把所有紅燈相依衝突排成全綠。",
+        "ja": "インストール不要のブラウザ／PWA向けMOD競合・ロード順パズルミニゲーム。決定論的制約ソルバーで毎日の出題が100%解けることを保証し、起動カウントダウン前に赤い依存衝突をすべて解消する。"
       }
     }
   ]
